@@ -84,8 +84,8 @@ if (-not $repoExists) {
 }
 
 $remoteUrl = "https://github.com/$Owner/$Repo.git"
-$originUrl = git remote get-url origin 2>$null
-if ($LASTEXITCODE -eq 0 -and $originUrl) {
+$remoteNames = @(git remote 2>$null)
+if ($remoteNames -contains "origin") {
     git remote set-url origin $remoteUrl
 } else {
     git remote add origin $remoteUrl
