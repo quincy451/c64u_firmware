@@ -15,3 +15,5 @@ Use `SHA256SUMS.txt` to verify the files after cloning or downloading.
 ## Publishing note
 
 No license or redistribution grant was included with the firmware archive in this directory. If you do not have redistribution rights, keep the GitHub repository private.
+
+See `PUBLISHING.md` for the one-command publish step once a GitHub token is available.
